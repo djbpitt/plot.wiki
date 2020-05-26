@@ -1,1 +1,0 @@
-This repo contains XSLT packages (`<xsl:package>`) with functions for statistical plotting
