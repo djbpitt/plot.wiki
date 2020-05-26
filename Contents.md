@@ -1,3 +1,0 @@
-* This
-* That
-* The other
